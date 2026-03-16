@@ -1,0 +1,325 @@
+{
+  "source": "consensus_market_odds_2026",
+  "teams": {
+    "Duke": {
+      "american_odds": 350,
+      "implied_prob": 0.222222,
+      "no_vig_prob": 0.087444
+    },
+    "Auburn": {
+      "american_odds": 450,
+      "implied_prob": 0.181818,
+      "no_vig_prob": 0.071545
+    },
+    "Florida": {
+      "american_odds": 500,
+      "implied_prob": 0.166667,
+      "no_vig_prob": 0.065583
+    },
+    "Houston": {
+      "american_odds": 600,
+      "implied_prob": 0.142857,
+      "no_vig_prob": 0.056214
+    },
+    "Alabama": {
+      "american_odds": 700,
+      "implied_prob": 0.125,
+      "no_vig_prob": 0.049188
+    },
+    "St. John's": {
+      "american_odds": 700,
+      "implied_prob": 0.125,
+      "no_vig_prob": 0.049188
+    },
+    "Tennessee": {
+      "american_odds": 700,
+      "implied_prob": 0.125,
+      "no_vig_prob": 0.049188
+    },
+    "Michigan State": {
+      "american_odds": 800,
+      "implied_prob": 0.111111,
+      "no_vig_prob": 0.043722
+    },
+    "Purdue": {
+      "american_odds": 1000,
+      "implied_prob": 0.090909,
+      "no_vig_prob": 0.035773
+    },
+    "Iowa State": {
+      "american_odds": 1100,
+      "implied_prob": 0.083333,
+      "no_vig_prob": 0.032792
+    },
+    "Kentucky": {
+      "american_odds": 1200,
+      "implied_prob": 0.076923,
+      "no_vig_prob": 0.030269
+    },
+    "Wisconsin": {
+      "american_odds": 1400,
+      "implied_prob": 0.066667,
+      "no_vig_prob": 0.026233
+    },
+    "Texas Tech": {
+      "american_odds": 1500,
+      "implied_prob": 0.0625,
+      "no_vig_prob": 0.024594
+    },
+    "Illinois": {
+      "american_odds": 1500,
+      "implied_prob": 0.0625,
+      "no_vig_prob": 0.024594
+    },
+    "Arizona": {
+      "american_odds": 1600,
+      "implied_prob": 0.058824,
+      "no_vig_prob": 0.023147
+    },
+    "Texas A&M": {
+      "american_odds": 1800,
+      "implied_prob": 0.052632,
+      "no_vig_prob": 0.020711
+    },
+    "Maryland": {
+      "american_odds": 2000,
+      "implied_prob": 0.047619,
+      "no_vig_prob": 0.018738
+    },
+    "Louisville": {
+      "american_odds": 2200,
+      "implied_prob": 0.043478,
+      "no_vig_prob": 0.017109
+    },
+    "Oregon": {
+      "american_odds": 2500,
+      "implied_prob": 0.038462,
+      "no_vig_prob": 0.015135
+    },
+    "Memphis": {
+      "american_odds": 2800,
+      "implied_prob": 0.034483,
+      "no_vig_prob": 0.013569
+    },
+    "Missouri": {
+      "american_odds": 3000,
+      "implied_prob": 0.032258,
+      "no_vig_prob": 0.012694
+    },
+    "Creighton": {
+      "american_odds": 3000,
+      "implied_prob": 0.032258,
+      "no_vig_prob": 0.012694
+    },
+    "BYU": {
+      "american_odds": 3500,
+      "implied_prob": 0.027778,
+      "no_vig_prob": 0.010931
+    },
+    "Kansas": {
+      "american_odds": 3500,
+      "implied_prob": 0.027778,
+      "no_vig_prob": 0.010931
+    },
+    "Gonzaga": {
+      "american_odds": 3500,
+      "implied_prob": 0.027778,
+      "no_vig_prob": 0.010931
+    },
+    "Saint Mary's": {
+      "american_odds": 4000,
+      "implied_prob": 0.02439,
+      "no_vig_prob": 0.009598
+    },
+    "Clemson": {
+      "american_odds": 4000,
+      "implied_prob": 0.02439,
+      "no_vig_prob": 0.009598
+    },
+    "UConn": {
+      "american_odds": 4000,
+      "implied_prob": 0.02439,
+      "no_vig_prob": 0.009598
+    },
+    "UCLA": {
+      "american_odds": 4500,
+      "implied_prob": 0.021739,
+      "no_vig_prob": 0.008554
+    },
+    "Utah State": {
+      "american_odds": 4500,
+      "implied_prob": 0.021739,
+      "no_vig_prob": 0.008554
+    },
+    "Mississippi State": {
+      "american_odds": 5000,
+      "implied_prob": 0.019608,
+      "no_vig_prob": 0.007716
+    },
+    "Georgia": {
+      "american_odds": 5000,
+      "implied_prob": 0.019608,
+      "no_vig_prob": 0.007716
+    },
+    "Oklahoma": {
+      "american_odds": 5000,
+      "implied_prob": 0.019608,
+      "no_vig_prob": 0.007716
+    },
+    "Indiana": {
+      "american_odds": 5000,
+      "implied_prob": 0.019608,
+      "no_vig_prob": 0.007716
+    },
+    "Boise State": {
+      "american_odds": 5500,
+      "implied_prob": 0.017857,
+      "no_vig_prob": 0.007027
+    },
+    "Ole Miss": {
+      "american_odds": 5500,
+      "implied_prob": 0.017857,
+      "no_vig_prob": 0.007027
+    },
+    "Arkansas": {
+      "american_odds": 5500,
+      "implied_prob": 0.017857,
+      "no_vig_prob": 0.007027
+    },
+    "Xavier": {
+      "american_odds": 5500,
+      "implied_prob": 0.017857,
+      "no_vig_prob": 0.007027
+    },
+    "New Mexico": {
+      "american_odds": 6000,
+      "implied_prob": 0.016393,
+      "no_vig_prob": 0.006451
+    },
+    "Vanderbilt": {
+      "american_odds": 6000,
+      "implied_prob": 0.016393,
+      "no_vig_prob": 0.006451
+    },
+    "San Diego State": {
+      "american_odds": 7000,
+      "implied_prob": 0.014085,
+      "no_vig_prob": 0.005542
+    },
+    "Drake": {
+      "american_odds": 7000,
+      "implied_prob": 0.014085,
+      "no_vig_prob": 0.005542
+    },
+    "TCU": {
+      "american_odds": 7000,
+      "implied_prob": 0.014085,
+      "no_vig_prob": 0.005542
+    },
+    "VCU": {
+      "american_odds": 8000,
+      "implied_prob": 0.012346,
+      "no_vig_prob": 0.004858
+    },
+    "Colorado State": {
+      "american_odds": 8000,
+      "implied_prob": 0.012346,
+      "no_vig_prob": 0.004858
+    },
+    "UC San Diego": {
+      "american_odds": 9000,
+      "implied_prob": 0.010989,
+      "no_vig_prob": 0.004324
+    },
+    "McNeese": {
+      "american_odds": 9000,
+      "implied_prob": 0.010989,
+      "no_vig_prob": 0.004324
+    },
+    "Liberty": {
+      "american_odds": 10000,
+      "implied_prob": 0.009901,
+      "no_vig_prob": 0.003896
+    },
+    "Akron": {
+      "american_odds": 12000,
+      "implied_prob": 0.008264,
+      "no_vig_prob": 0.003252
+    },
+    "Yale": {
+      "american_odds": 12000,
+      "implied_prob": 0.008264,
+      "no_vig_prob": 0.003252
+    },
+    "Furman": {
+      "american_odds": 12000,
+      "implied_prob": 0.008264,
+      "no_vig_prob": 0.003252
+    },
+    "Princeton": {
+      "american_odds": 15000,
+      "implied_prob": 0.006623,
+      "no_vig_prob": 0.002606
+    },
+    "High Point": {
+      "american_odds": 15000,
+      "implied_prob": 0.006623,
+      "no_vig_prob": 0.002606
+    },
+    "Lipscomb": {
+      "american_odds": 18000,
+      "implied_prob": 0.005525,
+      "no_vig_prob": 0.002174
+    },
+    "Colgate": {
+      "american_odds": 18000,
+      "implied_prob": 0.005525,
+      "no_vig_prob": 0.002174
+    },
+    "Troy": {
+      "american_odds": 20000,
+      "implied_prob": 0.004975,
+      "no_vig_prob": 0.001958
+    },
+    "Bryant": {
+      "american_odds": 25000,
+      "implied_prob": 0.003984,
+      "no_vig_prob": 0.001568
+    },
+    "Wofford": {
+      "american_odds": 25000,
+      "implied_prob": 0.003984,
+      "no_vig_prob": 0.001568
+    },
+    "Montana": {
+      "american_odds": 25000,
+      "implied_prob": 0.003984,
+      "no_vig_prob": 0.001568
+    },
+    "SIUE": {
+      "american_odds": 30000,
+      "implied_prob": 0.003322,
+      "no_vig_prob": 0.001307
+    },
+    "UMBC": {
+      "american_odds": 50000,
+      "implied_prob": 0.001996,
+      "no_vig_prob": 0.000785
+    },
+    "American": {
+      "american_odds": 50000,
+      "implied_prob": 0.001996,
+      "no_vig_prob": 0.000785
+    },
+    "Norfolk State": {
+      "american_odds": 50000,
+      "implied_prob": 0.001996,
+      "no_vig_prob": 0.000785
+    },
+    "SIU Edwardsville": {
+      "american_odds": 50000,
+      "implied_prob": 0.001996,
+      "no_vig_prob": 0.000785
+    }
+  }
+}

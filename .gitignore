@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated outputs (rebuild with scripts/build.py)
+data/processed/
+models/xgb_model.pkl
+site/bracket_data.json
+
+# Kaggle data (download separately)
+data/kaggle/
+
+# Misc
+.DS_Store
+*.egg-info/

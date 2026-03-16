@@ -1,0 +1,41 @@
+{
+  "accuracy": 0.6928,
+  "accuracy_std": 0.0083,
+  "log_loss": 0.5667,
+  "log_loss_std": 0.0098,
+  "training_samples": 5036,
+  "features": [
+    "seed_diff",
+    "win_pct_diff",
+    "ppg_diff",
+    "opp_ppg_diff",
+    "point_diff_diff",
+    "seed_a",
+    "seed_b",
+    "win_pct_a",
+    "win_pct_b",
+    "ppg_a",
+    "ppg_b",
+    "opp_ppg_a",
+    "opp_ppg_b",
+    "point_diff_a",
+    "point_diff_b"
+  ],
+  "feature_importances": {
+    "seed_diff": 0.3642,
+    "seed_a": 0.1003,
+    "seed_b": 0.0775,
+    "point_diff_diff": 0.0539,
+    "point_diff_b": 0.042,
+    "point_diff_a": 0.0399,
+    "win_pct_b": 0.0397,
+    "ppg_b": 0.038,
+    "ppg_a": 0.0368,
+    "win_pct_a": 0.0366,
+    "win_pct_diff": 0.036,
+    "ppg_diff": 0.0347,
+    "opp_ppg_b": 0.0342,
+    "opp_ppg_diff": 0.0335,
+    "opp_ppg_a": 0.0326
+  }
+}
