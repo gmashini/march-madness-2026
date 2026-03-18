@@ -1,0 +1,853 @@
+{
+  "training_rows": 2764,
+  "seasons": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "models": [
+    {
+      "model": "rf_rich",
+      "mean_accuracy": 0.7026,
+      "std_accuracy": 0.0595,
+      "mean_log_loss": 0.556,
+      "std_log_loss": 0.0562,
+      "seasons": 20
+    },
+    {
+      "model": "seed_logit",
+      "mean_accuracy": 0.6992,
+      "std_accuracy": 0.046,
+      "mean_log_loss": 0.5708,
+      "std_log_loss": 0.0554,
+      "seasons": 20
+    },
+    {
+      "model": "logit_rich",
+      "mean_accuracy": 0.7049,
+      "std_accuracy": 0.0497,
+      "mean_log_loss": 0.5856,
+      "std_log_loss": 0.0844,
+      "seasons": 20
+    },
+    {
+      "model": "xgb_rich",
+      "mean_accuracy": 0.6905,
+      "std_accuracy": 0.0528,
+      "mean_log_loss": 0.608,
+      "std_log_loss": 0.0954,
+      "seasons": 20
+    },
+    {
+      "model": "hgb_rich",
+      "mean_accuracy": 0.6968,
+      "std_accuracy": 0.0635,
+      "mean_log_loss": 0.6862,
+      "std_log_loss": 0.1859,
+      "seasons": 20
+    }
+  ],
+  "season_backtest": [
+    {
+      "model": "seed_logit",
+      "season": 2004,
+      "accuracy": 0.7422,
+      "log_loss": 0.5105,
+      "samples": 128
+    },
+    {
+      "model": "seed_logit",
+      "season": 2005,
+      "accuracy": 0.6875,
+      "log_loss": 0.5504,
+      "samples": 128
+    },
+    {
+      "model": "seed_logit",
+      "season": 2006,
+      "accuracy": 0.6641,
+      "log_loss": 0.601,
+      "samples": 128
+    },
+    {
+      "model": "seed_logit",
+      "season": 2007,
+      "accuracy": 0.7969,
+      "log_loss": 0.4392,
+      "samples": 128
+    },
+    {
+      "model": "seed_logit",
+      "season": 2008,
+      "accuracy": 0.7656,
+      "log_loss": 0.5275,
+      "samples": 128
+    },
+    {
+      "model": "seed_logit",
+      "season": 2009,
+      "accuracy": 0.7422,
+      "log_loss": 0.4929,
+      "samples": 128
+    },
+    {
+      "model": "seed_logit",
+      "season": 2010,
+      "accuracy": 0.6719,
+      "log_loss": 0.5953,
+      "samples": 128
+    },
+    {
+      "model": "seed_logit",
+      "season": 2011,
+      "accuracy": 0.6716,
+      "log_loss": 0.6148,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2012,
+      "accuracy": 0.709,
+      "log_loss": 0.5832,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2013,
+      "accuracy": 0.6642,
+      "log_loss": 0.6228,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2014,
+      "accuracy": 0.6418,
+      "log_loss": 0.6279,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2015,
+      "accuracy": 0.7761,
+      "log_loss": 0.5276,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2016,
+      "accuracy": 0.6642,
+      "log_loss": 0.5981,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2017,
+      "accuracy": 0.7537,
+      "log_loss": 0.5335,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2018,
+      "accuracy": 0.6642,
+      "log_loss": 0.6066,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2019,
+      "accuracy": 0.6716,
+      "log_loss": 0.5255,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2021,
+      "accuracy": 0.6742,
+      "log_loss": 0.6567,
+      "samples": 132
+    },
+    {
+      "model": "seed_logit",
+      "season": 2022,
+      "accuracy": 0.6567,
+      "log_loss": 0.6295,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2023,
+      "accuracy": 0.6866,
+      "log_loss": 0.6055,
+      "samples": 134
+    },
+    {
+      "model": "seed_logit",
+      "season": 2024,
+      "accuracy": 0.6791,
+      "log_loss": 0.5679,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2004,
+      "accuracy": 0.7188,
+      "log_loss": 0.6859,
+      "samples": 128
+    },
+    {
+      "model": "logit_rich",
+      "season": 2005,
+      "accuracy": 0.625,
+      "log_loss": 0.8169,
+      "samples": 128
+    },
+    {
+      "model": "logit_rich",
+      "season": 2006,
+      "accuracy": 0.7031,
+      "log_loss": 0.5877,
+      "samples": 128
+    },
+    {
+      "model": "logit_rich",
+      "season": 2007,
+      "accuracy": 0.7812,
+      "log_loss": 0.4216,
+      "samples": 128
+    },
+    {
+      "model": "logit_rich",
+      "season": 2008,
+      "accuracy": 0.75,
+      "log_loss": 0.4962,
+      "samples": 128
+    },
+    {
+      "model": "logit_rich",
+      "season": 2009,
+      "accuracy": 0.7031,
+      "log_loss": 0.5469,
+      "samples": 128
+    },
+    {
+      "model": "logit_rich",
+      "season": 2010,
+      "accuracy": 0.6875,
+      "log_loss": 0.5952,
+      "samples": 128
+    },
+    {
+      "model": "logit_rich",
+      "season": 2011,
+      "accuracy": 0.6269,
+      "log_loss": 0.6371,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2012,
+      "accuracy": 0.6567,
+      "log_loss": 0.6054,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2013,
+      "accuracy": 0.6716,
+      "log_loss": 0.6003,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2014,
+      "accuracy": 0.7015,
+      "log_loss": 0.5697,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2015,
+      "accuracy": 0.791,
+      "log_loss": 0.4961,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2016,
+      "accuracy": 0.7463,
+      "log_loss": 0.5518,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2017,
+      "accuracy": 0.7313,
+      "log_loss": 0.5232,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2018,
+      "accuracy": 0.7164,
+      "log_loss": 0.5974,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2019,
+      "accuracy": 0.7761,
+      "log_loss": 0.4927,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2021,
+      "accuracy": 0.6818,
+      "log_loss": 0.6149,
+      "samples": 132
+    },
+    {
+      "model": "logit_rich",
+      "season": 2022,
+      "accuracy": 0.6418,
+      "log_loss": 0.675,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2023,
+      "accuracy": 0.6567,
+      "log_loss": 0.6185,
+      "samples": 134
+    },
+    {
+      "model": "logit_rich",
+      "season": 2024,
+      "accuracy": 0.7313,
+      "log_loss": 0.5797,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2004,
+      "accuracy": 0.7578,
+      "log_loss": 0.5245,
+      "samples": 128
+    },
+    {
+      "model": "rf_rich",
+      "season": 2005,
+      "accuracy": 0.6875,
+      "log_loss": 0.5789,
+      "samples": 128
+    },
+    {
+      "model": "rf_rich",
+      "season": 2006,
+      "accuracy": 0.6641,
+      "log_loss": 0.5783,
+      "samples": 128
+    },
+    {
+      "model": "rf_rich",
+      "season": 2007,
+      "accuracy": 0.8047,
+      "log_loss": 0.4389,
+      "samples": 128
+    },
+    {
+      "model": "rf_rich",
+      "season": 2008,
+      "accuracy": 0.8281,
+      "log_loss": 0.4742,
+      "samples": 128
+    },
+    {
+      "model": "rf_rich",
+      "season": 2009,
+      "accuracy": 0.7109,
+      "log_loss": 0.5002,
+      "samples": 128
+    },
+    {
+      "model": "rf_rich",
+      "season": 2010,
+      "accuracy": 0.6562,
+      "log_loss": 0.5446,
+      "samples": 128
+    },
+    {
+      "model": "rf_rich",
+      "season": 2011,
+      "accuracy": 0.6194,
+      "log_loss": 0.6697,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2012,
+      "accuracy": 0.694,
+      "log_loss": 0.5876,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2013,
+      "accuracy": 0.6343,
+      "log_loss": 0.596,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2014,
+      "accuracy": 0.6791,
+      "log_loss": 0.5785,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2015,
+      "accuracy": 0.7761,
+      "log_loss": 0.5265,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2016,
+      "accuracy": 0.694,
+      "log_loss": 0.5646,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2017,
+      "accuracy": 0.7836,
+      "log_loss": 0.5027,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2018,
+      "accuracy": 0.6791,
+      "log_loss": 0.5696,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2019,
+      "accuracy": 0.7239,
+      "log_loss": 0.4875,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2021,
+      "accuracy": 0.6667,
+      "log_loss": 0.5993,
+      "samples": 132
+    },
+    {
+      "model": "rf_rich",
+      "season": 2022,
+      "accuracy": 0.6194,
+      "log_loss": 0.6328,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2023,
+      "accuracy": 0.694,
+      "log_loss": 0.5997,
+      "samples": 134
+    },
+    {
+      "model": "rf_rich",
+      "season": 2024,
+      "accuracy": 0.6791,
+      "log_loss": 0.5655,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2004,
+      "accuracy": 0.7109,
+      "log_loss": 1.1549,
+      "samples": 128
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2005,
+      "accuracy": 0.6094,
+      "log_loss": 1.0695,
+      "samples": 128
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2006,
+      "accuracy": 0.6484,
+      "log_loss": 0.8291,
+      "samples": 128
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2007,
+      "accuracy": 0.7891,
+      "log_loss": 0.4376,
+      "samples": 128
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2008,
+      "accuracy": 0.7734,
+      "log_loss": 0.5595,
+      "samples": 128
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2009,
+      "accuracy": 0.6719,
+      "log_loss": 0.5621,
+      "samples": 128
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2010,
+      "accuracy": 0.6562,
+      "log_loss": 0.6564,
+      "samples": 128
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2011,
+      "accuracy": 0.6642,
+      "log_loss": 0.895,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2012,
+      "accuracy": 0.6791,
+      "log_loss": 0.6907,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2013,
+      "accuracy": 0.6194,
+      "log_loss": 0.68,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2014,
+      "accuracy": 0.6642,
+      "log_loss": 0.591,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2015,
+      "accuracy": 0.7687,
+      "log_loss": 0.5887,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2016,
+      "accuracy": 0.7313,
+      "log_loss": 0.6013,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2017,
+      "accuracy": 0.7985,
+      "log_loss": 0.4446,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2018,
+      "accuracy": 0.7612,
+      "log_loss": 0.6329,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2019,
+      "accuracy": 0.7985,
+      "log_loss": 0.5102,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2021,
+      "accuracy": 0.6591,
+      "log_loss": 0.6883,
+      "samples": 132
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2022,
+      "accuracy": 0.6269,
+      "log_loss": 0.787,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2023,
+      "accuracy": 0.6493,
+      "log_loss": 0.7148,
+      "samples": 134
+    },
+    {
+      "model": "hgb_rich",
+      "season": 2024,
+      "accuracy": 0.6567,
+      "log_loss": 0.6303,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2004,
+      "accuracy": 0.7109,
+      "log_loss": 0.6369,
+      "samples": 128
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2005,
+      "accuracy": 0.6953,
+      "log_loss": 0.7253,
+      "samples": 128
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2006,
+      "accuracy": 0.6484,
+      "log_loss": 0.7316,
+      "samples": 128
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2007,
+      "accuracy": 0.7344,
+      "log_loss": 0.4452,
+      "samples": 128
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2008,
+      "accuracy": 0.7812,
+      "log_loss": 0.4909,
+      "samples": 128
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2009,
+      "accuracy": 0.6953,
+      "log_loss": 0.5422,
+      "samples": 128
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2010,
+      "accuracy": 0.6094,
+      "log_loss": 0.6345,
+      "samples": 128
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2011,
+      "accuracy": 0.6119,
+      "log_loss": 0.7908,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2012,
+      "accuracy": 0.6866,
+      "log_loss": 0.66,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2013,
+      "accuracy": 0.6866,
+      "log_loss": 0.6359,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2014,
+      "accuracy": 0.6866,
+      "log_loss": 0.6003,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2015,
+      "accuracy": 0.7313,
+      "log_loss": 0.5121,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2016,
+      "accuracy": 0.6716,
+      "log_loss": 0.6375,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2017,
+      "accuracy": 0.791,
+      "log_loss": 0.4723,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2018,
+      "accuracy": 0.7313,
+      "log_loss": 0.5647,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2019,
+      "accuracy": 0.7537,
+      "log_loss": 0.4982,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2021,
+      "accuracy": 0.6667,
+      "log_loss": 0.6232,
+      "samples": 132
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2022,
+      "accuracy": 0.6269,
+      "log_loss": 0.7336,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2023,
+      "accuracy": 0.6194,
+      "log_loss": 0.6461,
+      "samples": 134
+    },
+    {
+      "model": "xgb_rich",
+      "season": 2024,
+      "accuracy": 0.6716,
+      "log_loss": 0.579,
+      "samples": 134
+    }
+  ],
+  "best_model": "rf_rich",
+  "best_model_top_features": [
+    {
+      "feature": "massey_mean_diff",
+      "importance": 0.077865
+    },
+    {
+      "feature": "massey_median_diff",
+      "importance": 0.061046
+    },
+    {
+      "feature": "seed_diff",
+      "importance": 0.043599
+    },
+    {
+      "feature": "massey_best_diff",
+      "importance": 0.040201
+    },
+    {
+      "feature": "massey_mean_a",
+      "importance": 0.034643
+    },
+    {
+      "feature": "massey_mean_b",
+      "importance": 0.033972
+    },
+    {
+      "feature": "massey_median_a",
+      "importance": 0.030045
+    },
+    {
+      "feature": "massey_median_b",
+      "importance": 0.029817
+    },
+    {
+      "feature": "net_rating_diff",
+      "importance": 0.027362
+    },
+    {
+      "feature": "avg_margin_diff",
+      "importance": 0.02328
+    },
+    {
+      "feature": "seed_b",
+      "importance": 0.021713
+    },
+    {
+      "feature": "sos_win_pct_diff",
+      "importance": 0.021324
+    },
+    {
+      "feature": "sos_net_rating_diff",
+      "importance": 0.020041
+    },
+    {
+      "feature": "seed_a",
+      "importance": 0.018961
+    },
+    {
+      "feature": "massey_best_a",
+      "importance": 0.018174
+    },
+    {
+      "feature": "massey_best_b",
+      "importance": 0.017771
+    },
+    {
+      "feature": "sos_win_pct_b",
+      "importance": 0.014674
+    },
+    {
+      "feature": "net_rating_a",
+      "importance": 0.012473
+    },
+    {
+      "feature": "sos_win_pct_a",
+      "importance": 0.012125
+    },
+    {
+      "feature": "off_rating_diff",
+      "importance": 0.012096
+    }
+  ]
+}

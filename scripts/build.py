@@ -39,6 +39,7 @@ PROCESSED_DIR= ROOT / "data" / "processed"
 MODELS_DIR   = ROOT / "models"
 # Output goes directly to the website directory so it can be served immediately
 SITE_DIR     = ROOT / ".." / "dead-reckoning-site" / "march-madness"
+COMPARE_OUTPUT_DIR = ROOT / "experiments" / "model_compare" / "output"
 
 
 def run(script: str, label: str) -> bool:
@@ -58,6 +59,21 @@ def run(script: str, label: str) -> bool:
     print(f"{'─'*60}")
     result = subprocess.run(
         [sys.executable, str(ROOT / "scripts" / script)],
+        cwd=ROOT
+    )
+    if result.returncode != 0:
+        print(f"  ✗ {label} failed (exit {result.returncode})")
+        return False
+    return True
+
+
+def run_project_script(script_path: Path, label: str) -> bool:
+    """Run an arbitrary Python script inside the project tree."""
+    print(f"\n{'─'*60}")
+    print(f"  Running: {label}")
+    print(f"{'─'*60}")
+    result = subprocess.run(
+        [sys.executable, str(script_path)],
         cwd=ROOT
     )
     if result.returncode != 0:
@@ -86,6 +102,7 @@ def check_prerequisites() -> dict[str, bool]:
         "model":         (MODELS_DIR / "xgb_model.pkl").exists(),
         "predictions":   (PROCESSED_DIR / "predictions.json").exists(),
         "monte_carlo":   (PROCESSED_DIR / "monte_carlo_results.json").exists(),
+        "compare_predictions": (COMPARE_OUTPUT_DIR / "predictions_2026.json").exists(),
     }
 
 
@@ -117,12 +134,21 @@ def compute_predicted_bracket(bracket: dict, predictions: dict,
     rng = random.Random(seed)    # seeded RNG for reproducibility
     all_matchups = predictions.get("all_matchups", {})
     r64_probs    = predictions.get("r64_matchups", {})
+    features_used = predictions.get("features_used", [])
+    round_scoped_matchups = bool(all_matchups and isinstance(next(iter(all_matchups.values())), dict) and
+                                 next(iter(all_matchups.values())) and
+                                 isinstance(next(iter(next(iter(all_matchups.values())).values())), dict))
 
     def get_prob(t1: str, t2: str, rnd: str) -> float:
         """Look up win probability from predictions. Fall back to 50/50 if not found."""
-        p = all_matchups.get(t1, {}).get(rnd, {}).get(t2)
-        if p is not None:
-            return p
+        if round_scoped_matchups:
+            p = all_matchups.get(t1, {}).get(rnd, {}).get(t2)
+            if p is not None:
+                return p
+        else:
+            p = all_matchups.get(t1, {}).get(t2)
+            if p is not None:
+                return p
         p = r64_probs.get(t1, {}).get(t2)
         return p if p is not None else 0.5
 
@@ -231,6 +257,7 @@ def assemble_bracket_data() -> dict:
     # These files may not exist if partial builds were run — use empty defaults
     metrics     = json.loads((MODELS_DIR / "model_metrics.json").read_text()) if (MODELS_DIR / "model_metrics.json").exists() else {}
     predictions = json.loads((PROCESSED_DIR / "predictions.json").read_text()) if (PROCESSED_DIR / "predictions.json").exists() else {}
+    compare_predictions = json.loads((COMPARE_OUTPUT_DIR / "predictions_2026.json").read_text()) if (COMPARE_OUTPUT_DIR / "predictions_2026.json").exists() else {}
 
     odds_teams = odds_raw.get("teams", {})
     mc_factors = mc.get("r64_blended_factors", {})
@@ -323,8 +350,27 @@ def assemble_bracket_data() -> dict:
             "top_champions": mc.get("top_champions", []),   # top 10 teams by championship prob
             "upset_alerts":  mc.get("upset_alerts", []),    # likely first-round upsets
         },
-        # One complete predicted bracket (reproducible, used for bracket tree visualization)
-        "predicted_bracket": compute_predicted_bracket(bracket, predictions),
+        # Model-specific outputs for the bracket comparison UI
+        "models": {
+            "claude": {
+                "label": "Claude",
+                "description": "Built using Claude Code with the original XGBoost, seed-history, and head-to-head blend.",
+                "metrics": {
+                    "accuracy": metrics.get("accuracy", 0.0),
+                    "log_loss": metrics.get("log_loss", 0.0),
+                    "training_samples": metrics.get("training_samples", 0),
+                },
+                "predicted_bracket": compute_predicted_bracket(bracket, predictions),
+            },
+            "chat_gpt": {
+                "label": "ChatGPT",
+                "description": "Built using Codex with a richer feature set from detailed box scores and rating signals.",
+                "name": compare_predictions.get("model_name", "rf_rich"),
+                "backtest_summary": compare_predictions.get("backtest_summary", []),
+                "top_features": compare_predictions.get("top_features", []),
+                "predicted_bracket": compute_predicted_bracket(bracket, compare_predictions, seed=2027) if compare_predictions else None,
+            },
+        },
     }
 
 
@@ -370,6 +416,10 @@ def main() -> None:
         return
     if not run("monte_carlo.py", "Monte Carlo simulation"):
         return
+    if full or not prereqs["compare_predictions"]:
+        if not run_project_script(ROOT / "experiments" / "model_compare" / "predict_2026.py",
+                                  "Generate comparison-model predictions"):
+            return
 
     # ── ASSEMBLE FINAL OUTPUT ─────────────────────────────────────────────────
     data = assemble_bracket_data()
