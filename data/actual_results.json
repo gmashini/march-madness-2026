@@ -1,0 +1,496 @@
+{
+  "year": 2026,
+  "last_updated": null,
+  "rounds_complete": [],
+  "regions": {
+    "East": {
+      "rounds": {
+        "R64": [
+          {
+            "t1": "Duke",
+            "s1": 1,
+            "t2": "Siena",
+            "s2": 16,
+            "winner": null
+          },
+          {
+            "t1": "Ohio State",
+            "s1": 8,
+            "t2": "TCU",
+            "s2": 9,
+            "winner": null
+          },
+          {
+            "t1": "St. John's",
+            "s1": 5,
+            "t2": "Northern Iowa",
+            "s2": 12,
+            "winner": null
+          },
+          {
+            "t1": "Kansas",
+            "s1": 4,
+            "t2": "Cal Baptist",
+            "s2": 13,
+            "winner": null
+          },
+          {
+            "t1": "Louisville",
+            "s1": 6,
+            "t2": "South Florida",
+            "s2": 11,
+            "winner": null
+          },
+          {
+            "t1": "Michigan State",
+            "s1": 3,
+            "t2": "North Dakota State",
+            "s2": 14,
+            "winner": null
+          },
+          {
+            "t1": "UCLA",
+            "s1": 7,
+            "t2": "Central Florida",
+            "s2": 10,
+            "winner": null
+          },
+          {
+            "t1": "Connecticut",
+            "s1": 2,
+            "t2": "Furman",
+            "s2": 15,
+            "winner": null
+          }
+        ],
+        "R32": [
+          {
+            "t1": "Duke",
+            "s1": 1,
+            "t2": "Ohio State",
+            "s2": 8,
+            "winner": null
+          },
+          {
+            "t1": "St. John's",
+            "s1": 5,
+            "t2": "Cal Baptist",
+            "s2": 13,
+            "winner": null
+          },
+          {
+            "t1": "Louisville",
+            "s1": 6,
+            "t2": "Michigan State",
+            "s2": 3,
+            "winner": null
+          },
+          {
+            "t1": "UCLA",
+            "s1": 7,
+            "t2": "Connecticut",
+            "s2": 2,
+            "winner": null
+          }
+        ],
+        "S16": [
+          {
+            "t1": "Ohio State",
+            "s1": 8,
+            "t2": "St. John's",
+            "s2": 5,
+            "winner": null
+          },
+          {
+            "t1": "Michigan State",
+            "s1": 3,
+            "t2": "Connecticut",
+            "s2": 2,
+            "winner": null
+          }
+        ],
+        "E8": [
+          {
+            "t1": "St. John's",
+            "s1": 5,
+            "t2": "Connecticut",
+            "s2": 2,
+            "winner": null
+          }
+        ]
+      }
+    },
+    "West": {
+      "rounds": {
+        "R64": [
+          {
+            "t1": "Arizona",
+            "s1": 1,
+            "t2": "Long Island",
+            "s2": 16,
+            "winner": null
+          },
+          {
+            "t1": "Villanova",
+            "s1": 8,
+            "t2": "Utah State",
+            "s2": 9,
+            "winner": null
+          },
+          {
+            "t1": "Wisconsin",
+            "s1": 5,
+            "t2": "High Point",
+            "s2": 12,
+            "winner": null
+          },
+          {
+            "t1": "Arkansas",
+            "s1": 4,
+            "t2": "Hawaii",
+            "s2": 13,
+            "winner": null
+          },
+          {
+            "t1": "BYU",
+            "s1": 6,
+            "t2": "Texas/NC State",
+            "s2": 11,
+            "winner": null
+          },
+          {
+            "t1": "Gonzaga",
+            "s1": 3,
+            "t2": "Kennesaw State",
+            "s2": 14,
+            "winner": null
+          },
+          {
+            "t1": "Miami (FL)",
+            "s1": 7,
+            "t2": "Missouri",
+            "s2": 10,
+            "winner": null
+          },
+          {
+            "t1": "Purdue",
+            "s1": 2,
+            "t2": "Queens",
+            "s2": 15,
+            "winner": null
+          }
+        ],
+        "R32": [
+          {
+            "t1": "Arizona",
+            "s1": 1,
+            "t2": "Villanova",
+            "s2": 8,
+            "winner": null
+          },
+          {
+            "t1": "High Point",
+            "s1": 12,
+            "t2": "Arkansas",
+            "s2": 4,
+            "winner": null
+          },
+          {
+            "t1": "Texas/NC State",
+            "s1": 11,
+            "t2": "Gonzaga",
+            "s2": 3,
+            "winner": null
+          },
+          {
+            "t1": "Missouri",
+            "s1": 10,
+            "t2": "Purdue",
+            "s2": 2,
+            "winner": null
+          }
+        ],
+        "S16": [
+          {
+            "t1": "Arizona",
+            "s1": 1,
+            "t2": "Arkansas",
+            "s2": 4,
+            "winner": null
+          },
+          {
+            "t1": "Gonzaga",
+            "s1": 3,
+            "t2": "Purdue",
+            "s2": 2,
+            "winner": null
+          }
+        ],
+        "E8": [
+          {
+            "t1": "Arkansas",
+            "s1": 4,
+            "t2": "Purdue",
+            "s2": 2,
+            "winner": null
+          }
+        ]
+      }
+    },
+    "Midwest": {
+      "rounds": {
+        "R64": [
+          {
+            "t1": "Michigan",
+            "s1": 1,
+            "t2": "UMBC/Howard",
+            "s2": 16,
+            "winner": null
+          },
+          {
+            "t1": "Georgia",
+            "s1": 8,
+            "t2": "Saint Louis",
+            "s2": 9,
+            "winner": null
+          },
+          {
+            "t1": "Texas Tech",
+            "s1": 5,
+            "t2": "Akron",
+            "s2": 12,
+            "winner": null
+          },
+          {
+            "t1": "Alabama",
+            "s1": 4,
+            "t2": "Hofstra",
+            "s2": 13,
+            "winner": null
+          },
+          {
+            "t1": "Tennessee",
+            "s1": 6,
+            "t2": "Miami (OH)/SMU",
+            "s2": 11,
+            "winner": null
+          },
+          {
+            "t1": "Virginia",
+            "s1": 3,
+            "t2": "Wright State",
+            "s2": 14,
+            "winner": null
+          },
+          {
+            "t1": "Kentucky",
+            "s1": 7,
+            "t2": "Santa Clara",
+            "s2": 10,
+            "winner": null
+          },
+          {
+            "t1": "Iowa State",
+            "s1": 2,
+            "t2": "Tennessee State",
+            "s2": 15,
+            "winner": null
+          }
+        ],
+        "R32": [
+          {
+            "t1": "Michigan",
+            "s1": 1,
+            "t2": "Saint Louis",
+            "s2": 9,
+            "winner": null
+          },
+          {
+            "t1": "Texas Tech",
+            "s1": 5,
+            "t2": "Alabama",
+            "s2": 4,
+            "winner": null
+          },
+          {
+            "t1": "Miami (OH)/SMU",
+            "s1": 11,
+            "t2": "Virginia",
+            "s2": 3,
+            "winner": null
+          },
+          {
+            "t1": "Kentucky",
+            "s1": 7,
+            "t2": "Iowa State",
+            "s2": 2,
+            "winner": null
+          }
+        ],
+        "S16": [
+          {
+            "t1": "Michigan",
+            "s1": 1,
+            "t2": "Texas Tech",
+            "s2": 5,
+            "winner": null
+          },
+          {
+            "t1": "Virginia",
+            "s1": 3,
+            "t2": "Iowa State",
+            "s2": 2,
+            "winner": null
+          }
+        ],
+        "E8": [
+          {
+            "t1": "Michigan",
+            "s1": 1,
+            "t2": "Iowa State",
+            "s2": 2,
+            "winner": null
+          }
+        ]
+      }
+    },
+    "South": {
+      "rounds": {
+        "R64": [
+          {
+            "t1": "Florida",
+            "s1": 1,
+            "t2": "Pra. View/Lehigh",
+            "s2": 16,
+            "winner": null
+          },
+          {
+            "t1": "Clemson",
+            "s1": 8,
+            "t2": "Iowa",
+            "s2": 9,
+            "winner": null
+          },
+          {
+            "t1": "Vanderbilt",
+            "s1": 5,
+            "t2": "McNeese State",
+            "s2": 12,
+            "winner": null
+          },
+          {
+            "t1": "Nebraska",
+            "s1": 4,
+            "t2": "Troy",
+            "s2": 13,
+            "winner": null
+          },
+          {
+            "t1": "North Carolina",
+            "s1": 6,
+            "t2": "VCU",
+            "s2": 11,
+            "winner": null
+          },
+          {
+            "t1": "Illinois",
+            "s1": 3,
+            "t2": "Penn",
+            "s2": 14,
+            "winner": null
+          },
+          {
+            "t1": "Saint Mary's",
+            "s1": 7,
+            "t2": "Texas A&M",
+            "s2": 10,
+            "winner": null
+          },
+          {
+            "t1": "Houston",
+            "s1": 2,
+            "t2": "Idaho",
+            "s2": 15,
+            "winner": null
+          }
+        ],
+        "R32": [
+          {
+            "t1": "Florida",
+            "s1": 1,
+            "t2": "Iowa",
+            "s2": 9,
+            "winner": null
+          },
+          {
+            "t1": "Vanderbilt",
+            "s1": 5,
+            "t2": "Nebraska",
+            "s2": 4,
+            "winner": null
+          },
+          {
+            "t1": "VCU",
+            "s1": 11,
+            "t2": "Illinois",
+            "s2": 3,
+            "winner": null
+          },
+          {
+            "t1": "Saint Mary's",
+            "s1": 7,
+            "t2": "Idaho",
+            "s2": 15,
+            "winner": null
+          }
+        ],
+        "S16": [
+          {
+            "t1": "Florida",
+            "s1": 1,
+            "t2": "Vanderbilt",
+            "s2": 5,
+            "winner": null
+          },
+          {
+            "t1": "VCU",
+            "s1": 11,
+            "t2": "Saint Mary's",
+            "s2": 7,
+            "winner": null
+          }
+        ],
+        "E8": [
+          {
+            "t1": "Florida",
+            "s1": 1,
+            "t2": "VCU",
+            "s2": 11,
+            "winner": null
+          }
+        ]
+      }
+    }
+  },
+  "f4_left": {
+    "t1": "St. John's",
+    "s1": 5,
+    "t2": "Florida",
+    "s2": 1,
+    "winner": null
+  },
+  "f4_right": {
+    "t1": "Arkansas",
+    "s1": 4,
+    "t2": "Michigan",
+    "s2": 1,
+    "winner": null
+  },
+  "ncg": {
+    "t1": "Florida",
+    "s1": 1,
+    "t2": "Arkansas",
+    "s2": 4,
+    "winner": null
+  }
+}
